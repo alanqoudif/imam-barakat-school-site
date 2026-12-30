@@ -18,6 +18,12 @@
             <li><a href="login.html">تسجيل الخروج</a></li>
         </ul>
     </nav>
+
+    <header>
+        <h1>اختيار المواد</h1>
+    </header>
+
+    <main>
     <form id="subject-form" action="submit_selection.php" method="post">
         <!-- حقل اسم الطالب -->
         <label for="student-name">اسم الطالب:</label>
@@ -28,21 +34,24 @@
         <input type="text" id="class-grade" name="class_grade" placeholder="ادخل الصف" required>
 
         <!-- قائمة المواد -->
-        <label>اختر المواد:</label>
+        <fieldset class="subject-group">
+        <legend>اختر المواد:</legend>
         <ul class="subject-list">
-            <li><input type="checkbox" name="subjects[]" value="رياضيات"> رياضيات</li>
+            <li><label><input type="checkbox" name="subjects[]" value="رياضيات"> رياضيات</label></li>
 
-            <li><input type="checkbox" name="subjects[]" value="علوم"> علوم</li>
+            <li><label><input type="checkbox" name="subjects[]" value="علوم"> علوم</label></li>
 
-            <li><input type="checkbox" name="subjects[]" value="عربي"> عربي</li>
+            <li><label><input type="checkbox" name="subjects[]" value="عربي"> عربي</label></li>
 
-            <li><input type="checkbox" name="subjects[]" value="تاريخ"> تاريخ</li>
+            <li><label><input type="checkbox" name="subjects[]" value="تاريخ"> تاريخ</label></li>
             
-            <li><input type="checkbox" name="subjects[]" value="فيزياء"> فيزياء</li>
+            <li><label><input type="checkbox" name="subjects[]" value="فيزياء"> فيزياء</label></li>
         </ul>
+        </fieldset>
 
         <!-- زر الإرسال -->
         <button type="submit">اختيار</button>
     </form>
+    </main>
 </body>
 </html>

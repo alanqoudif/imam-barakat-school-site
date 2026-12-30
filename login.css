@@ -10,13 +10,13 @@
 
 .login-container h2 {
     text-align: center;
-    color: #2e8b57;
+    color: #267349;
 }
 
 .login-container label {
     margin-top: 10px;
     display: block;
-    color: #2e8b57;
+    color: #267349;
 }
 
 .login-container input[type="text"], 
@@ -25,12 +25,12 @@
     padding: 10px;
     margin-top: 5px;
     margin-bottom: 15px;
-    border: 1px solid #2e8b57;
+    border: 1px solid #267349;
     border-radius: 4px;
 }
 
 .login-container button {
-    background-color: #2e8b57;
+    background-color: #267349;
     color: #fff;
     border: none;
     padding: 10px;
@@ -40,7 +40,7 @@
 }
 
 .login-container button:hover {
-    background-color: #3cb371;
+    background-color: #1f5f3c;
 }
 
 
@@ -57,7 +57,7 @@ body {
 
 /* شريط التنقل */
 nav {
-    background-color: #2e8b57; /* لون أخضر داكن */
+    background-color: #267349; /* لون أخضر داكن */
     overflow: hidden;
     padding: 10px 0;
 }
@@ -83,7 +83,7 @@ nav ul li a {
 }
 
 nav ul li a:hover {
-    background-color: #3cb371; /* لون أخضر فاتح عند التمرير */
+    background-color: #1f5f3c; /* لون أخضر أغمق عند التمرير */
 }
 
 /* شعار المدرسة */
@@ -100,7 +100,7 @@ header {
     padding: 20px;
     background-color: #fff;
     text-align: center;
-    border-bottom: 2px solid #2e8b57;
+    border-bottom: 2px solid #267349;
 }
 
 header img {
@@ -108,7 +108,7 @@ header img {
 }
 
 header h1 {
-    color: #2e8b57;
+    color: #267349;
     margin: 10px 0 5px 0;
 }
 
@@ -129,13 +129,13 @@ header p {
 
 .login-container h2 {
     text-align: center;
-    color: #2e8b57;
+    color: #267349;
 }
 
 .login-container label {
     margin-top: 10px;
     display: block;
-    color: #2e8b57;
+    color: #267349;
 }
 
 .login-container input[type="text"], 
@@ -144,12 +144,12 @@ header p {
     padding: 10px;
     margin-top: 5px;
     margin-bottom: 15px;
-    border: 1px solid #2e8b57;
+    border: 1px solid #267349;
     border-radius: 4px;
 }
 
 .login-container button {
-    background-color: #2e8b57;
+    background-color: #267349;
     color: #fff;
     border: none;
     padding: 10px;
@@ -159,7 +159,7 @@ header p {
 }
 
 .login-container button:hover {
-    background-color: #3cb371;
+    background-color: #1f5f3c;
 }
 
 /* الأقسام */
@@ -173,11 +173,11 @@ section {
 
 /* العناوين */
 h1, h2 {
-    color: #2e8b57;
+    color: #267349;
 }
 
 h2 {
-    border-bottom: 2px solid #2e8b57;
+    border-bottom: 2px solid #267349;
     padding-bottom: 5px;
 }
 
@@ -189,7 +189,7 @@ table {
 }
 
 table, th, td {
-    border: 1px solid #2e8b57;
+    border: 1px solid #267349;
 }
 
 th, td {
@@ -198,7 +198,7 @@ th, td {
 }
 
 th {
-    background-color: #3cb371;
+    background-color: #1f5f3c;
     color: white;
 }
 
@@ -210,7 +210,7 @@ tr:nth-child(even) {
 button {
     width: 100%;
     padding: 10px;
-    background-color: #2e8b57;
+    background-color: #267349;
     color: #fff;
     border: none;
     cursor: pointer;
@@ -218,12 +218,12 @@ button {
 }
 
 button:hover {
-    background-color: #3cb371;
+    background-color: #1f5f3c;
 }
 
 /* تذييل الصفحة */
 footer {
-    background-color: #2e8b57;
+    background-color: #267349;
     color: #fff;
     text-align: center;
     padding: 10px;
@@ -275,4 +275,24 @@ footer {
 .error-message {
     color: red;
     margin-top: 10px;
+}
+
+
+/* إظهار العنصر المحدد عند استخدام لوحة المفاتيح */
+:focus-visible {
+    outline: 3px solid #1f5f3c;
+    outline-offset: 2px;
+}
+
+nav a:focus-visible {
+    outline-color: #fff;
+    outline-offset: -4px;
+}
+
+/* منع التمرير الأفقي */
+footer,
+.box,
+.link-box,
+.login-container input {
+    box-sizing: border-box;
 }

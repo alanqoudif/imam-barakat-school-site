@@ -26,48 +26,32 @@
         <p>نقدم لك فريقًا تعليميًا متميزًا.</p>
     </header>
 
+    <main>
+
     <section>
         <h2>التخصصات الرئيسية</h2>
         <div class="box-container">
-            <div class="box" onclick="toggleSubBoxes('dept1')">
-                <h3>الصف العاشر</h3>
-            </div>
-            <div class="box" onclick="toggleSubBoxes('dept2')">
-                <h3>الصف  الحادي العاشر</h3>
-            </div>
-            <div class="box" onclick="toggleSubBoxes('dept3')">
-                <h3>الصف  الثاني عشر</h3>
-            </div>
+            <button type="button" class="box" aria-expanded="false" aria-controls="dept1" onclick="toggleSubBoxes('dept1')">الصف العاشر</button>
+            <button type="button" class="box" aria-expanded="false" aria-controls="dept2" onclick="toggleSubBoxes('dept2')">الصف الحادي عشر</button>
+            <button type="button" class="box" aria-expanded="false" aria-controls="dept3" onclick="toggleSubBoxes('dept3')">الصف الثاني عشر</button>
         </div>
 
         <!-- Sub Boxes for التخصص الأول -->
         <div id="dept1" class="hidden">
             <h2>الصف العاشر</h2>
             <div class="box-container">
-                <div class="box" onclick="toggleLinkBoxes('subdept1_1')">
-                    <h4>المادة 1</h4>
-                </div>
-                <div class="box" onclick="toggleLinkBoxes('subdept1_2')">
-                    <h4>المادة 2</h4>
-                </div>
-                <div class="box" onclick="toggleLinkBoxes('subdept1_3')">
-                    <h4>المادة 3</h4>
-                </div>
-                <div class="box" onclick="toggleLinkBoxes('subdept1_4')">
-                    <h4>المادة 4</h4>
-                </div>
-                <div class="box" onclick="toggleLinkBoxes('subdept1_5')">
-                    <h4>المادة 5</h4>
-                </div>
-                <div class="box" onclick="toggleLinkBoxes('subdept1_6')">
-                    <h4>المادة 6</h4>
-                </div>
+                <button type="button" class="box" aria-expanded="false" aria-controls="subdept1_1" onclick="toggleLinkBoxes('subdept1_1')">المادة 1</button>
+                <button type="button" class="box" aria-expanded="false" aria-controls="subdept1_2" onclick="toggleLinkBoxes('subdept1_2')">المادة 2</button>
+                <button type="button" class="box" aria-expanded="false" aria-controls="subdept1_3" onclick="toggleLinkBoxes('subdept1_3')">المادة 3</button>
+                <button type="button" class="box" aria-expanded="false" aria-controls="subdept1_4" onclick="toggleLinkBoxes('subdept1_4')">المادة 4</button>
+                <button type="button" class="box" aria-expanded="false" aria-controls="subdept1_5" onclick="toggleLinkBoxes('subdept1_5')">المادة 5</button>
+                <button type="button" class="box" aria-expanded="false" aria-controls="subdept1_6" onclick="toggleLinkBoxes('subdept1_6')">المادة 6</button>
             </div>
         </div>
 
         <!-- Link Boxes for المادة 1 -->
         <div id="subdept1_1" class="hidden">
-            <h2>صف عاشر</h2>
+            <h2>المادة 1 - الصف العاشر</h2>
             <div class="box-container">
                 <div class="link-box">
                     <a href="https://example.com/link1">كتاب</a>
@@ -83,7 +67,7 @@
 
         <!-- Link Boxes for المادة 2 -->
         <div id="subdept1_2" class="hidden">
-            <h2>الصف الحادي عشر</h2>
+            <h2>المادة 2 - الصف العاشر</h2>
             <div class="box-container">
                 <div class="link-box">
                     <a href="https://example.com/link4">كتاب</a>
@@ -96,12 +80,9 @@
                 </div>
             </div>
         </div>
-
-
-
 
         <div id="subdept1_3" class="hidden">
-            <h2>الصف الثاني عشر</h2>
+            <h2>المادة 3 - الصف العاشر</h2>
             <div class="box-container">
                 <div class="link-box">
                     <a href="https://example.com/link4">كتاب</a>
@@ -115,10 +96,8 @@
             </div>
         </div>
 
-
-
         <div id="subdept1_4" class="hidden">
-            <h2>الصف الثاني عشر</h2>
+            <h2>المادة 4 - الصف العاشر</h2>
             <div class="box-container">
                 <div class="link-box">
                     <a href="https://example.com/link4">كتاب</a>
@@ -133,7 +112,7 @@
         </div>
 
         <div id="subdept1_5" class="hidden">
-            <h2>الصف الثاني عشر</h2>
+            <h2>المادة 5 - الصف العاشر</h2>
             <div class="box-container">
                 <div class="link-box">
                     <a href="https://example.com/link4">كتاب</a>
@@ -148,7 +127,7 @@
         </div>
 
         <div id="subdept1_6" class="hidden">
-            <h2>الصف الثاني عشر</h2>
+            <h2>المادة 6 - الصف العاشر</h2>
             <div class="box-container">
                 <div class="link-box">
                     <a href="https://example.com/link4">كتاب</a>
@@ -162,42 +141,22 @@
             </div>
         </div>
 
-
-
-
-
-
-        <section>
-           
-    
-            <!-- Sub Boxes for التخصص الأول -->
+        <!-- Sub Boxes for التخصص الأول -->
             <div id="dept2" class="hidden">
-                <h2>الصف العاشر</h2>
+                <h2>الصف الحادي عشر</h2>
                 <div class="box-container">
-                    <div class="box" onclick="toggleLinkBoxes('subdept1_1')">
-                        <h4>المادة 1</h4>
-                    </div>
-                    <div class="box" onclick="toggleLinkBoxes('subdept1_2')">
-                        <h4>المادة 2</h4>
-                    </div>
-                    <div class="box" onclick="toggleLinkBoxes('subdept1_3')">
-                        <h4>المادة 3</h4>
-                    </div>
-                    <div class="box" onclick="toggleLinkBoxes('subdept1_4')">
-                        <h4>المادة 4</h4>
-                    </div>
-                    <div class="box" onclick="toggleLinkBoxes('subdept1_5')">
-                        <h4>المادة 5</h4>
-                    </div>
-                    <div class="box" onclick="toggleLinkBoxes('subdept1_6')">
-                        <h4>المادة 6</h4>
-                    </div>
+                    <button type="button" class="box" aria-expanded="false" aria-controls="subdept2_1" onclick="toggleLinkBoxes('subdept2_1')">المادة 1</button>
+                    <button type="button" class="box" aria-expanded="false" aria-controls="subdept2_2" onclick="toggleLinkBoxes('subdept2_2')">المادة 2</button>
+                    <button type="button" class="box" aria-expanded="false" aria-controls="subdept2_3" onclick="toggleLinkBoxes('subdept2_3')">المادة 3</button>
+                    <button type="button" class="box" aria-expanded="false" aria-controls="subdept2_4" onclick="toggleLinkBoxes('subdept2_4')">المادة 4</button>
+                    <button type="button" class="box" aria-expanded="false" aria-controls="subdept2_5" onclick="toggleLinkBoxes('subdept2_5')">المادة 5</button>
+                    <button type="button" class="box" aria-expanded="false" aria-controls="subdept2_6" onclick="toggleLinkBoxes('subdept2_6')">المادة 6</button>
                 </div>
             </div>
     
             <!-- Link Boxes for المادة 1 -->
-            <div id="subdept1_1" class="hidden">
-                <h2>صف عاشر</h2>
+            <div id="subdept2_1" class="hidden">
+                <h2>المادة 1 - الصف الحادي عشر</h2>
                 <div class="box-container">
                     <div class="link-box">
                         <a href="https://example.com/link1">كتاب</a>
@@ -212,8 +171,38 @@
             </div>
     
             <!-- Link Boxes for المادة 2 -->
-            <div id="subdept1_2" class="hidden">
-                <h2>الصف الحادي عشر</h2>
+            <div id="subdept2_2" class="hidden">
+                <h2>المادة 2 - الصف الحادي عشر</h2>
+                <div class="box-container">
+                    <div class="link-box">
+                        <a href="https://example.com/link4">كتاب</a>
+                    </div>
+                    <div class="link-box">
+                        <a href="https://example.com/link5">ملخصات</a>
+                    </div>
+                    <div class="link-box">
+                        <a href="https://example.com/link6">اختبارات</a>
+                    </div>
+                </div>
+            </div>
+
+            <div id="subdept2_3" class="hidden">
+                <h2>المادة 3 - الصف الحادي عشر</h2>
+                <div class="box-container">
+                    <div class="link-box">
+                        <a href="https://example.com/link4">كتاب</a>
+                    </div>
+                    <div class="link-box">
+                        <a href="https://example.com/link5">ملخصات</a>
+                    </div>
+                    <div class="link-box">
+                        <a href="https://example.com/link6">اختبارات</a>
+                    </div>
+                </div>
+            </div>
+
+            <div id="subdept2_4" class="hidden">
+                <h2>المادة 4 - الصف الحادي عشر</h2>
                 <div class="box-container">
                     <div class="link-box">
                         <a href="https://example.com/link4">كتاب</a>
@@ -227,11 +216,8 @@
                 </div>
             </div>
     
-    
-    
-    
-            <div id="subdept1_3" class="hidden">
-                <h2>الصف الثاني عشر</h2>
+            <div id="subdept2_5" class="hidden">
+                <h2>المادة 5 - الصف الحادي عشر</h2>
                 <div class="box-container">
                     <div class="link-box">
                         <a href="https://example.com/link4">كتاب</a>
@@ -245,10 +231,8 @@
                 </div>
             </div>
     
-    
-    
-            <div id="subdept1_4" class="hidden">
-                <h2>الصف الثاني عشر</h2>
+            <div id="subdept2_6" class="hidden">
+                <h2>المادة 6 - الصف الحادي عشر</h2>
                 <div class="box-container">
                     <div class="link-box">
                         <a href="https://example.com/link4">كتاب</a>
@@ -261,79 +245,25 @@
                     </div>
                 </div>
             </div>
-    
-            <div id="subdept1_5" class="hidden">
-                <h2>الصف الثاني عشر</h2>
-                <div class="box-container">
-                    <div class="link-box">
-                        <a href="https://example.com/link4">كتاب</a>
-                    </div>
-                    <div class="link-box">
-                        <a href="https://example.com/link5">ملخصات</a>
-                    </div>
-                    <div class="link-box">
-                        <a href="https://example.com/link6">اختبارات</a>
-                    </div>
-                </div>
-            </div>
-    
-            <div id="subdept1_6" class="hidden">
-                <h2>الصف الثاني عشر</h2>
-                <div class="box-container">
-                    <div class="link-box">
-                        <a href="https://example.com/link4">كتاب</a>
-                    </div>
-                    <div class="link-box">
-                        <a href="https://example.com/link5">ملخصات</a>
-                    </div>
-                    <div class="link-box">
-                        <a href="https://example.com/link6">اختبارات</a>
-                    </div>
-                </div>
-            </div>
-    
-       
 
         <!-- يمكنك تكرار الأقسام الفرعية للمواد الأخرى بنفس الطريقة -->
 
-        
-    </section>
-
-
-
-
-
-    <section>
-           
-    
         <!-- Sub Boxes for التخصص الأول -->
         <div id="dept3" class="hidden">
-            <h2>الصف العاشر</h2>
+            <h2>الصف الثاني عشر</h2>
             <div class="box-container">
-                <div class="box" onclick="toggleLinkBoxes('subdept1_1')">
-                    <h4>المادة 1</h4>
-                </div>
-                <div class="box" onclick="toggleLinkBoxes('subdept1_2')">
-                    <h4>المادة 2</h4>
-                </div>
-                <div class="box" onclick="toggleLinkBoxes('subdept1_3')">
-                    <h4>المادة 3</h4>
-                </div>
-                <div class="box" onclick="toggleLinkBoxes('subdept1_4')">
-                    <h4>المادة 4</h4>
-                </div>
-                <div class="box" onclick="toggleLinkBoxes('subdept1_5')">
-                    <h4>المادة 5</h4>
-                </div>
-                <div class="box" onclick="toggleLinkBoxes('subdept1_6')">
-                    <h4>المادة 6</h4>
-                </div>
+                <button type="button" class="box" aria-expanded="false" aria-controls="subdept3_1" onclick="toggleLinkBoxes('subdept3_1')">المادة 1</button>
+                <button type="button" class="box" aria-expanded="false" aria-controls="subdept3_2" onclick="toggleLinkBoxes('subdept3_2')">المادة 2</button>
+                <button type="button" class="box" aria-expanded="false" aria-controls="subdept3_3" onclick="toggleLinkBoxes('subdept3_3')">المادة 3</button>
+                <button type="button" class="box" aria-expanded="false" aria-controls="subdept3_4" onclick="toggleLinkBoxes('subdept3_4')">المادة 4</button>
+                <button type="button" class="box" aria-expanded="false" aria-controls="subdept3_5" onclick="toggleLinkBoxes('subdept3_5')">المادة 5</button>
+                <button type="button" class="box" aria-expanded="false" aria-controls="subdept3_6" onclick="toggleLinkBoxes('subdept3_6')">المادة 6</button>
             </div>
         </div>
 
         <!-- Link Boxes for المادة 1 -->
-        <div id="subdept1_1" class="hidden">
-            <h2>صف عاشر</h2>
+        <div id="subdept3_1" class="hidden">
+            <h2>المادة 1 - الصف الثاني عشر</h2>
             <div class="box-container">
                 <div class="link-box">
                     <a href="https://example.com/link1">كتاب</a>
@@ -348,8 +278,8 @@
         </div>
 
         <!-- Link Boxes for المادة 2 -->
-        <div id="subdept1_2" class="hidden">
-            <h2>الصف الحادي عشر</h2>
+        <div id="subdept3_2" class="hidden">
+            <h2>المادة 2 - الصف الثاني عشر</h2>
             <div class="box-container">
                 <div class="link-box">
                     <a href="https://example.com/link4">كتاب</a>
@@ -363,11 +293,8 @@
             </div>
         </div>
 
-
-
-
-        <div id="subdept1_3" class="hidden">
-            <h2>الصف الثاني عشر</h2>
+        <div id="subdept3_3" class="hidden">
+            <h2>المادة 3 - الصف الثاني عشر</h2>
             <div class="box-container">
                 <div class="link-box">
                     <a href="https://example.com/link4">كتاب</a>
@@ -381,10 +308,8 @@
             </div>
         </div>
 
-
-
-        <div id="subdept1_4" class="hidden">
-            <h2>الصف الثاني عشر</h2>
+        <div id="subdept3_4" class="hidden">
+            <h2>المادة 4 - الصف الثاني عشر</h2>
             <div class="box-container">
                 <div class="link-box">
                     <a href="https://example.com/link4">كتاب</a>
@@ -398,8 +323,8 @@
             </div>
         </div>
 
-        <div id="subdept1_5" class="hidden">
-            <h2>الصف الثاني عشر</h2>
+        <div id="subdept3_5" class="hidden">
+            <h2>المادة 5 - الصف الثاني عشر</h2>
             <div class="box-container">
                 <div class="link-box">
                     <a href="https://example.com/link4">كتاب</a>
@@ -413,8 +338,8 @@
             </div>
         </div>
 
-        <div id="subdept1_6" class="hidden">
-            <h2>الصف الثاني عشر</h2>
+        <div id="subdept3_6" class="hidden">
+            <h2>المادة 6 - الصف الثاني عشر</h2>
             <div class="box-container">
                 <div class="link-box">
                     <a href="https://example.com/link4">كتاب</a>
@@ -427,27 +352,14 @@
                 </div>
             </div>
         </div>
-
-   
 
     <!-- يمكنك تكرار الأقسام الفرعية للمواد الأخرى بنفس الطريقة -->
-
-    
-</section>
-
-<footer>
-    <p>&copy; 2024 مدرسة إمام بركات. جميع الحقوق محفوظة.</p>
-</footer>
+    </section>
+    </main>
 
     <footer>
         <p>&copy; 2024 مدرسة إمام بركات. جميع الحقوق محفوظة.</p>
     </footer>
-
-
-
-
-
-
 
     <script src="scripts.js"></script>
 </body>
