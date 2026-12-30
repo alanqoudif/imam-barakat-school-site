@@ -15,30 +15,98 @@
             <li><a href="staff.html">الهيئة الدراسية</a></li>
             <li><a href="library.html">المكتبة</a></li>
             <li><a href="courses.html" id="courses-link" style="display: none;">اختيار مواد</a></li>
-            <li><a href="login.html">تسجيل الخروج</a></li>>
+            <li><a href="login.html">تسجيل الخروج</a></li>
         </ul>
     </nav>
     <header>
         <h1>الجداول المدرسية</h1>
     </header>
 
-    <div class="container">
-        <div class="box" onclick="showContent('html')">الصف العاشر</div>
-        <div class="box" onclick="showContent('css')">الصف الحادي عشر </div>
-        <div class="box" onclick="showContent('javascript')">الصف الثاني عشر</div>
-    </div>
+    <main>
+        <section>
+        <div class="box-container">
+            <button type="button" class="box" aria-expanded="false" aria-controls="grade10" onclick="toggleSchedule('grade10')">الصف العاشر</button>
+            <button type="button" class="box" aria-expanded="false" aria-controls="grade11" onclick="toggleSchedule('grade11')">الصف الحادي عشر</button>
+            <button type="button" class="box" aria-expanded="false" aria-controls="grade12" onclick="toggleSchedule('grade12')">الصف الثاني عشر</button>
+        </div>
+        </section>
 
-    <div id="content">
-        <h2>اختر مادة لعرض محتواها</h2>
-        <p>عند النقر على مادة ستظهر معلوماتها هنا.</p>
-    </div>
+        <section id="content">
+            <h2>اختر الصف لعرض جدوله</h2>
+            <p>عند اختيار الصف سيظهر جدوله هنا.</p>
+        </section>
 
-    <script src="script.js"></script>
+        <section id="grade10" class="hidden">
+            <h2 id="grade10-title">جدول الصف العاشر</h2>
+            <table aria-labelledby="grade10-title">
+                <thead>
+                    <tr>
+                        <th scope="col">اليوم</th>
+                        <th scope="col">الحصة الأولى</th>
+                        <th scope="col">الحصة الثانية</th>
+                        <th scope="col">الحصة الثالثة</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <th scope="row">الأحد</th>
+                        <td>رياضيات</td>
+                        <td>علوم</td>
+                        <td>لغة عربية</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <section id="grade11" class="hidden">
+            <h2 id="grade11-title">جدول الصف الحادي عشر</h2>
+            <table aria-labelledby="grade11-title">
+                <thead>
+                    <tr>
+                        <th scope="col">اليوم</th>
+                        <th scope="col">الحصة الأولى</th>
+                        <th scope="col">الحصة الثانية</th>
+                        <th scope="col">الحصة الثالثة</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <th scope="row">الأحد</th>
+                        <td>فيزياء</td>
+                        <td>كيمياء</td>
+                        <td>رياضيات</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <section id="grade12" class="hidden">
+            <h2 id="grade12-title">جدول الصف الثاني عشر</h2>
+            <table aria-labelledby="grade12-title">
+                <thead>
+                    <tr>
+                        <th scope="col">اليوم</th>
+                        <th scope="col">الحصة الأولى</th>
+                        <th scope="col">الحصة الثانية</th>
+                        <th scope="col">الحصة الثالثة</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <th scope="row">الأحد</th>
+                        <td>أحياء</td>
+                        <td>كيمياء</td>
+                        <td>فيزياء</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+    </main>
+
+    <script src="scripts.js"></script>
 
     <footer>
         <p>&copy; 2024 مدرسة إمام بركات. جميع الحقوق محفوظة.</p>
     </footer>
 </body>
 </html>
-
-

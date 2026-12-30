@@ -20,111 +20,38 @@ window.onload = function() {
 
 
 
-// js/scripts.js
+// تحديث حالة الأزرار (مفتوح / مغلق) لقارئات الشاشة
+function updateExpandedState() {
+    document.querySelectorAll('[aria-controls]').forEach(button => {
+        const panel = document.getElementById(button.getAttribute('aria-controls'));
+        button.setAttribute('aria-expanded', String(!panel.classList.contains('hidden')));
+    });
+}
 
+// إظهار لوحة أو إخفاؤها، مع إخفاء اللوحات الأخرى المطابقة للمحدد
+function togglePanel(panelId, otherPanels) {
+    const panel = document.getElementById(panelId);
+    const willOpen = panel.classList.contains('hidden');
+    document.querySelectorAll(otherPanels).forEach(p => p.classList.add('hidden'));
+    panel.classList.toggle('hidden', !willOpen);
+    updateExpandedState();
+    return willOpen;
+}
+
+// صفحة الهيئة الدراسية: الصفوف ثم المواد
 function toggleSubBoxes(deptId) {
-    const dept = document.getElementById(deptId);
-    if (dept.classList.contains('hidden')) {
-        // إخفاء جميع الأقسام الفرعية الأخرى
-        const allDepts = document.querySelectorAll('[id^="dept"]');
-        allDepts.forEach(d => {
-            if (d.id !== deptId) {
-                d.classList.add('hidden');
-            }
-        });
-
-        // إخفاء جميع الأقسام الفرعية للمواد
-        const allSubDepts = document.querySelectorAll('[id^="subdept"]');
-        allSubDepts.forEach(sd => sd.classList.add('hidden'));
-
-        dept.classList.remove('hidden');
-    } else {
-        dept.classList.add('hidden');
-    }
+    togglePanel(deptId, '[id^="dept"], [id^="subdept"]');
 }
 
 function toggleLinkBoxes(subdeptId) {
-    const subdept = document.getElementById(subdeptId);
-    if (subdept.classList.contains('hidden')) {
-        // إخفاء جميع الأقسام الفرعية الأخرى
-        const allSubDepts = document.querySelectorAll('[id^="subdept"]');
-        allSubDepts.forEach(sd => {
-            if (sd.id !== subdeptId) {
-                sd.classList.add('hidden');
-            }
-        });
-
-        subdept.classList.remove('hidden');
-    } else {
-        subdept.classList.add('hidden');
-    }
+    togglePanel(subdeptId, '[id^="subdept"]');
 }
 
-
-
-// js/scripts.js
-
-function toggleSubBoxes(deptId) {
-    const dept = document.getElementById(deptId);
-    const allDepts = document.querySelectorAll('[id^="dept"]');
-
-    // إخفاء جميع الأقسام الفرعية الأخرى
-    allDepts.forEach(d => {
-        if (d.id !== deptId) {
-            d.classList.add('hidden');
-        }
-    });
-
-    // إخفاء جميع الأقسام الفرعية للمواد
-    const allSubDepts = document.querySelectorAll('[id^="subdept"]');
-    allSubDepts.forEach(sd => {
-        if (!sd.id.startsWith(deptId)) {
-            sd.classList.add('hidden');
-        }
-    });
-
-    // إظهار أو إخفاء القسم الفرعي المطلوب
-    if (dept.classList.contains('hidden')) {
-        dept.classList.remove('hidden');
-    } else {
-        dept.classList.add('hidden');
-    }
+// صفحة الجداول المدرسية: جدول كل صف
+function toggleSchedule(gradeId) {
+    const isOpen = togglePanel(gradeId, 'section[id^="grade"]');
+    document.getElementById('content').classList.toggle('hidden', isOpen);
 }
-
-function toggleLinkBoxes(subdeptId) {
-    const subdept = document.getElementById(subdeptId);
-    const allSubDepts = document.querySelectorAll('[id^="subdept"]');
-
-    // إخفاء جميع الأقسام الفرعية الأخرى
-    allSubDepts.forEach(sd => {
-        if (sd.id !== subdeptId) {
-            sd.classList.add('hidden');
-        }
-    });
-
-    // إظهار أو إخفاء القسم الفرعي المطلوب
-    if (subdept.classList.contains('hidden')) {
-        subdept.classList.remove('hidden');
-    } else {
-        subdept.classList.add('hidden');
-    }
-}
-
-// إخفاء المربعات الفرعية والروابط عند تحميل الصفحة
-document.addEventListener('DOMContentLoaded', () => {
-    const allDepts = document.querySelectorAll('[id^="dept"]');
-    allDepts.forEach(dept => dept.classList.add('hidden'));
-
-    const allSubDepts = document.querySelectorAll('[id^="subdept"]');
-    allSubDepts.forEach(subdept => subdept.classList.add('hidden'));
-});
-
-
-
-
-
-
-
 
 // وظيفة لتسجيل الخروج
 function logout() {

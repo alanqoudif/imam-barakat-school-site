@@ -10,7 +10,7 @@ body {
 
 /* شريط التنقل */
 nav {
-    background-color: #2e8b57; /* لون أخضر داكن */
+    background-color: #267349; /* لون أخضر داكن */
     overflow: hidden;
     padding: 10px 0;
 }
@@ -36,7 +36,7 @@ nav ul li a {
 }
 
 nav ul li a:hover {
-    background-color: #3cb371; /* لون أخضر فاتح عند التمرير */
+    background-color: #1f5f3c; /* لون أخضر أغمق عند التمرير */
 }
 
 /* شعار المدرسة */
@@ -53,7 +53,7 @@ header {
     padding: 20px;
     background-color: #fff;
     text-align: center;
-    border-bottom: 2px solid #2e8b57;
+    border-bottom: 2px solid #267349;
 }
 
 header img {
@@ -61,7 +61,7 @@ header img {
 }
 
 header h1 {
-    color: #2e8b57;
+    color: #267349;
     margin: 10px 0 5px 0;
 }
 
@@ -81,11 +81,11 @@ section {
 
 /* العناوين */
 h1, h2 {
-    color: #2e8b57;
+    color: #267349;
 }
 
 h2 {
-    border-bottom: 2px solid #2e8b57;
+    border-bottom: 2px solid #267349;
     padding-bottom: 5px;
 }
 
@@ -97,7 +97,7 @@ table {
 }
 
 table, th, td {
-    border: 1px solid #2e8b57;
+    border: 1px solid #267349;
 }
 
 th, td {
@@ -106,7 +106,7 @@ th, td {
 }
 
 th {
-    background-color: #3cb371;
+    background-color: #1f5f3c;
     color: white;
 }
 
@@ -118,7 +118,7 @@ tr:nth-child(even) {
 button {
     width: 100%;
     padding: 10px;
-    background-color: #2e8b57;
+    background-color: #267349;
     color: #fff;
     border: none;
     cursor: pointer;
@@ -126,12 +126,12 @@ button {
 }
 
 button:hover {
-    background-color: #3cb371;
+    background-color: #1f5f3c;
 }
 
 /* تذييل الصفحة */
 footer {
-    background-color: #2e8b57;
+    background-color: #267349;
     color: #fff;
     text-align: center;
     padding: 10px;
@@ -147,8 +147,8 @@ footer {
 
 /* متغيرات الألوان */
 :root {
-    --primary-green: #2e8b57;
-    --secondary-green: #3cb371;
+    --primary-green: #267349;
+    --secondary-green: #1f5f3c;
     --light-green: #e6ffe6;
     --text-color: #555;
     --background-color: #f4f4f4;
@@ -434,4 +434,66 @@ footer {
 .hidden.show {
     display: block;
     opacity: 1;
+}
+
+
+/* نموذج اختيار المواد */
+#subject-form > label {
+    display: block;
+    margin: 10px 0 5px;
+}
+
+.subject-group {
+    border: 0;
+    margin: 15px 0;
+    padding: 0;
+}
+
+.subject-group legend {
+    padding: 0;
+}
+
+.subject-list {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.subject-list label {
+    display: inline-block;
+    padding: 6px 0;
+    cursor: pointer;
+}
+
+
+/* إظهار العنصر المحدد عند استخدام لوحة المفاتيح */
+:focus-visible {
+    outline: 3px solid #1f5f3c;
+    outline-offset: 2px;
+}
+
+nav a:focus-visible {
+    outline-color: #fff;
+    outline-offset: -4px;
+}
+
+/* منع التمرير الأفقي */
+footer,
+.box,
+.link-box,
+.login-container input {
+    box-sizing: border-box;
+}
+
+/* المربعات أزرار ليعمل فتحها بلوحة المفاتيح */
+button.box {
+    color: #267349;
+    font: inherit;
+    font-size: 1.15em;
+    font-weight: bold;
+}
+
+.box[aria-expanded="true"] {
+    background-color: #d4f4e5;
+    border-color: #1f5f3c;
 }
